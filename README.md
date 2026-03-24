@@ -43,6 +43,7 @@ Soy neuropsicólogo con una pasión por la tecnología y el "cacharreo". Me muev
 | Proyecto | Descripción |
 |----------|-------------|
 | [FocusGrid](https://github.com/jomatorralba/FocusGrid) | Prueba de atención sostenida y selectiva con mapa de calor, curva de rendimiento y tiempo de reacción |
+| [Re-Cognition](https://recognition.es) | Realidad Virtual aplicada a la neurorrehabilitación |
 | [MemoryMatrix](https://github.com/jomatorralba/MemoryMatrix) | Prueba de span de memoria visual |
 | [ReverseMatrix](https://github.com/jomatorralba/ReverseMatrix) | Prueba de memoria de trabajo en orden inverso |
 | [reconoce-emociones](https://github.com/jomatorralba/reconoce-emociones) | App de reconocimiento emocional |
