@@ -17,6 +17,7 @@
 Soy neuropsicólogo con una pasión por la tecnología y el "cacharreo". Me muevo en la intersección entre la **ciencia del cerebro** y las **herramientas digitales**, buscando siempre formas de combinar ambos mundos para crear soluciones útiles y "humanas".
 
 - 🧠 Trabajo en **NeuroINN**, aplicando la neurociencia en contextos reales
+- 🤝 Colaboro con **Neuroafeic**, asociación granadina de afectados por ictus
 - 💻 Disfruto construyendo proyectos que mezclan tecnología y salud mental
 - 🌱 Siempre aprendiendo algo nuevo, ya sea código, datos o neurociencia
 - 📍 Basado en **Barcelona-Cartagena-Granada**, España
