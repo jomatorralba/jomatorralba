@@ -14,7 +14,7 @@
 
 ## Sobre mí
 
-Soy neuropsicólogo con una pasión por la tecnología y el "cacharreo". Me muevo en la intersección entre la **ciencia del cerebro** y las **herramientas digitales**, buscando siempre formas de combinar ambos mundos para crear soluciones útiles.
+Soy neuropsicólogo con una pasión por la tecnología y el "cacharreo". Me muevo en la intersección entre la **ciencia del cerebro** y las **herramientas digitales**, buscando siempre formas de combinar ambos mundos para crear soluciones útiles y "humanas".
 
 - 🧠 Trabajo en **NeuroINN**, aplicando la neurociencia en contextos reales
 - 💻 Disfruto construyendo proyectos que mezclan tecnología y salud mental
