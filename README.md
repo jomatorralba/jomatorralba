@@ -19,7 +19,7 @@ Soy neuropsicólogo con una pasión por la tecnología y el "cacharreo". Me muev
 - 🧠 Trabajo en **NeuroINN**, aplicando la neurociencia en contextos reales
 - 💻 Disfruto construyendo proyectos que mezclan tecnología y salud mental
 - 🌱 Siempre aprendiendo algo nuevo, ya sea código, datos o neurociencia
-- 📍 Basado en **Granada**, España
+- 📍 Basado en **Barcelona-Cartagena-Granada**, España
 
 ---
 
