@@ -1,0 +1,22 @@
+name: Tarjetas de estadísticas del perfil
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["profile-summary-card-output/**"]
+  schedule:
+    - cron: "17 3 * * *"   # cada día a las 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}

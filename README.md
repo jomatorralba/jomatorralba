@@ -6,7 +6,7 @@
 
 [![Website](https://img.shields.io/badge/🌐_Web-josemariatorralba.com-0078D4?style=for-the-badge)](https://josemariatorralba.com)
 [![Location](https://img.shields.io/badge/📍-Granada,_España-green?style=for-the-badge)](#)
-[![Company](https://img.shields.io/badge/🧠-NeuroINN-purple?style=for-the-badge)](#)
+[![Company](https://img.shields.io/badge/🧠-Neuroinn-purple?style=for-the-badge)](#)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 Soy neuropsicólogo con una pasión por la tecnología y el "cacharreo". Me muevo en la intersección entre la **ciencia del cerebro** y las **herramientas digitales**, buscando siempre formas de combinar ambos mundos para crear soluciones útiles y "humanas".
 
-- 🧠 Trabajo en **NeuroINN**, aplicando la neurociencia en contextos reales
+- 🧠 Trabajo en **Neuroinn**, aplicando la neurociencia en contextos reales
 - 🤝 Colaboro con **Neuroafeic**, asociación granadina de afectados por ictus
 - 💻 Disfruto construyendo proyectos que mezclan tecnología y salud mental
 - 🌱 Siempre aprendiendo algo nuevo, ya sea código, datos o neurociencia
@@ -43,6 +43,7 @@ Soy neuropsicólogo con una pasión por la tecnología y el "cacharreo". Me muev
 
 | Proyecto | Descripción |
 |----------|-------------|
+| [ux-design-skill](https://github.com/jomatorralba/ux-design-skill) | Skill de Claude para diseñar y revisar interfaces usables y accesibles, con foco en accesibilidad cognitiva (EN/ES) |
 | [FocusGrid](https://github.com/jomatorralba/FocusGrid) | Prueba de atención sostenida y selectiva con mapa de calor, curva de rendimiento y tiempo de reacción |
 | [Re-Cognition](https://recognition.es) | Realidad Virtual aplicada a la neurorrehabilitación |
 | [MemoryMatrix](https://github.com/jomatorralba/MemoryMatrix) | Prueba de span de memoria visual |
@@ -61,8 +62,8 @@ Soy neuropsicólogo con una pasión por la tecnología y el "cacharreo". Me muev
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=jomatorralba&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jomatorralba&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img height="170" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Estadísticas de GitHub"/>
+<img height="170" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositorios por lenguaje"/>
 
 </div>
 
@@ -78,7 +79,7 @@ Soy neuropsicólogo con una pasión por la tecnología y el "cacharreo". Me muev
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/josemariatorralba.com-0078D4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://josemariatorralba.com)
+[![Website](https://img.shields.io/badge/🌐_Web-josemariatorralba.com-0078D4?style=for-the-badge)](https://josemariatorralba.com)
 [![GitHub](https://img.shields.io/badge/GitHub-jomatorralba-181717?style=for-the-badge&logo=github)](https://github.com/jomatorralba)
 
 </div>
